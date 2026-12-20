@@ -143,6 +143,7 @@ Tag your own plugin repo with the [`dsh-plugin`](https://github.com/topics/dsh-p
 
 - [BruceLanLan/dsh-tier-router](https://github.com/BruceLanLan/dsh-tier-router) — Two-tier routing: a strong tier plans and reviews, a cheap tier implements, with failure auto-escalation.
 - [btspoony/dsh-llm-fallbacks](https://github.com/btspoony/dsh-llm-fallbacks) — Role-based LLM retry and fallback strategies.
+- [BullModel/dsh-plugin-bullmodel](https://github.com/BullModel/dsh-plugin-bullmodel) — OpenAI-compatible multi-model LLM gateway provider with zero-key live USD/1M token pricing lookup, $1 budget simulator, and setup helper tools.
 - [dylan121322/llm-adaptive](https://github.com/dylan121322/llm-adaptive) — Per-request complexity classification with automatic provider routing.
 - [fieldnote-ops/keyringseam](https://github.com/fieldnote-ops/keyringseam) — macOS Keychain credential provider replacing the local-file default.
 - [franksong2702/dsh-codex-connect](https://github.com/franksong2702/dsh-codex-connect) — Connects ChatGPT OAuth / OpenAI Codex models to the harness.
