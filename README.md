@@ -204,6 +204,7 @@ Tag your own plugin repo with the [`dsh-plugin`](https://github.com/topics/dsh-p
 - [weibaohui/context-razor](https://github.com/weibaohui/context-razor) — Context trimmer: lists the current session's context entries with role, preview and ≈token estimate (cl100k), highlights over-threshold items, and removes selected entries exactly without LLM summarization.
 - [weibaohui/hermes-loop](https://github.com/weibaohui/hermes-loop) — Automatic post-conversation retrospective that distills useful experience into reusable skills for the skill library, with approval mode and skill-library governance (archive/restore, never deletes directly).
 - [Mutx163/dsh-model-memory](https://github.com/Mutx163/dsh-model-memory) — Reasoning-effort tier management for custom API models (low, medium, high, max) plus cross-session per-channel memory that restores the last model and effort level.
+- [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) — Recall past conversations with source quotes and review changes to saved memories.
 
 ### Tools & Capabilities
 
